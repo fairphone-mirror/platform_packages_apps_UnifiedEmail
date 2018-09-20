@@ -17,20 +17,20 @@
 
 package com.android.mail.ui;
 
-import android.content.Intent;
-import android.net.Uri;
-import android.os.Bundle;
-import android.support.v7.app.ActionBar;
-import android.support.v7.app.ActionBarActivity;
-import android.view.Menu;
-import android.view.MenuItem;
-
 import com.android.mail.R;
 import com.android.mail.browse.ConversationAccountController;
 import com.android.mail.content.ObjectCursor;
 import com.android.mail.providers.Account;
 import com.android.mail.providers.UIProvider;
 import com.android.mail.utils.Utils;
+
+import android.support.v7.app.ActionBar;
+import android.support.v7.app.ActionBarActivity;
+import android.content.Intent;
+import android.net.Uri;
+import android.os.Bundle;
+import android.view.Menu;
+import android.view.MenuItem;
 
 /**
  * Activity that provides support for querying an {@link Account}
@@ -57,7 +57,8 @@ public abstract class AccountFeedbackActivity extends ActionBarActivity
         super.onCreate(savedInstanceState);
         setContentView(R.layout.account_feedback_activity);
 
-        final ActionBar actionBar = getSupportActionBar();
+
+        final ActionBar actionBar = getSupportActionBar();;
         actionBar.setDisplayHomeAsUpEnabled(true);
 
         final Intent intent = getIntent();
